@@ -1,0 +1,15 @@
+# Локальные каталоги Terraform
+.terraform/
+.terraform.lock.hcl
+
+# Файлы состояния
+*.tfstate
+*.tfstate.*
+
+# Файлы с чувствительными данными
+*.tfvars
+*.tfvars.json
+
+# Логи и временные файлы
+crash.log
+*.backup
